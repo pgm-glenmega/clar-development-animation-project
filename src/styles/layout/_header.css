@@ -1,0 +1,9 @@
+header{
+    display: flex;
+    justify-content: right;
+}
+
+.logo{
+    width: 5rem;
+    fill: var(--main-blue);
+}

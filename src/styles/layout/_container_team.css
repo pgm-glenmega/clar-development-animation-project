@@ -1,0 +1,9 @@
+.block--team h2{
+    border-bottom: 2px solid var(--main-green--light);
+}
+
+.container--team{
+    padding: 10rem 0;
+    background-color: var(--main-green--dark);
+    color: var(--main-green--light);
+}

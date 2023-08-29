@@ -1,0 +1,25 @@
+.container--contact {
+    width: 100%;
+    padding: 10rem 0;
+    background-color: var(--main-orange);
+}
+
+.button--contact {
+    margin: 5rem auto;
+    border-radius: 50%;
+    width: 12rem;
+    padding: 4rem;
+    background-color: var(--main-blue);
+    color: var(--main-white--true);
+}
+
+.title--contact{
+    text-align: center;
+}
+
+.container--contact h1 {
+    font-size: var(--font-size--title-max);
+    color: var(--main-green--dark);
+    font-weight: 300;
+    padding-top: 10rem;
+}

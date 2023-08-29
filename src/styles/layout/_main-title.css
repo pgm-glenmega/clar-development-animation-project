@@ -1,0 +1,84 @@
+.container_top {
+    position: relative;
+    color: var(--main-blue);
+}
+
+.container__title {
+    margin-left: 20%;
+    text-transform: uppercase;
+}
+
+.title--main {
+    font-size: var(--font-size--title-max);
+    font-weight: lighter;
+}
+
+.title--main--right {
+    padding-left: 30%;
+}
+
+.title--tilt {
+    font-size: var(--font-size--title-max);
+    position: absolute;
+    writing-mode: vertical-rl;
+    left: 0;
+    top: 0;
+    font-weight: 300;
+    z-index: 10;
+}
+
+.container__text,
+.block--team {
+    display: flex;
+    width: 50%;
+    margin: auto;
+    gap: 4rem;
+    margin-top: var(--container--spacing);
+}
+
+.sub_text {
+    font-size: var(--font-size--sub);
+}
+
+.container--vision,
+.block--about,
+.block--team__text {
+    width: 100%;
+}
+
+.container--vision h2,
+.block--about h2,
+.block--team__text h2 {
+    border-bottom: 2px solid var(--main-blue);
+}
+
+.block--about h2 {
+    margin-top: 5rem;
+}
+
+.container--vision p,
+.block--about p,
+.block--team__text p {
+    font-size: var(--font-size--paragraphs);
+    margin-top: 2rem;
+}
+
+.container__title--modified {
+    margin: 0 10rem
+}
+
+.title--right {
+    justify-content: right;
+    display: flex;
+}
+
+.container__title--main {
+    display: flex;
+    gap: 2rem;
+}
+
+.text-container {
+    height: 150px;
+    overflow: hidden;
+    position: relative;
+}

@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Akzidenz-Grotesk';
+    src: url(../../../static/fonts/subset-AkzidenzGroteskBQ-Reg.29047bd5.woff2);
+}
+
+@font-face {
+    font-family: 'Canela Light';
+    src: url(../../../static/fonts/subset-Canela-Light.8ce6ec1c.woff2);
+}
+
+@font-face {
+    font-family: 'Canela Light Italic';
+    src: url(../../../static/fonts/subset-Canela-LightItalic.ee25cf68.woff2 );
+}
+
+@font-face {
+    font-family: 'Canela Regular';
+    src: url(../../../static/fonts/subset-Canela-Regular.woff2);
+}

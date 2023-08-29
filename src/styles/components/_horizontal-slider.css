@@ -1,0 +1,8 @@
+.slider__item {
+  color: var(--main-blue);
+  transform: translateX(30rem);
+}
+
+.slider__item p{
+  width: 10rem;
+}

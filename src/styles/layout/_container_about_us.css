@@ -1,0 +1,26 @@
+.container--about_us{
+    padding-top: 10rem;
+    background-color: var(--main-blue);
+    color: var(--main-white--true);
+    padding-bottom: 10rem;
+}
+
+.block--about{
+    width: 60%;
+}
+
+.block--about h2{
+    border-bottom: 2px solid var(--main-white--true);
+}
+
+ul{
+    margin-top: 2rem;
+}
+
+.block--about ul li::marker{
+    content: '\2731';
+}
+
+.block--about ul li{
+    padding-left: 2rem;
+}

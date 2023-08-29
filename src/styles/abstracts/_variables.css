@@ -1,0 +1,25 @@
+:root {
+    --font-size--lists: 0.85rem;
+    --font-size--paragraphs: 1.25rem;
+    --font-size--sub: 1.3rem;
+    --font-size--title--mobile: 2.5rem;
+    --font-size--title--min: 4.25rem;
+    --font-size--title-max: 7rem;
+    --font-size--display--min: 12rem;
+    --font-size--display--max: 14.5rem;
+
+    --container--spacing: 20rem;
+    
+    --main-white--true:  #ffffff;
+    --main-white--washed: #f8f6f1;
+    --main-black--washed: #1b1b1b;
+    --main-blue: #082b9d;
+    --main-green--dark: #0d4135;
+    --main-green--light: #8acdb8;
+    --main-brown: #a2543d;
+    --main-orange: #f4b63e;
+    --main-beige: #f7d1ba;
+
+    --font-title: 'Canela Regular';
+    --font-normal: 'Akzidenz-Grotesk';
+}
