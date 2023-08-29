@@ -10,7 +10,7 @@ export const pinAnimation = () => {
   const $pinContainers = document.querySelectorAll('[data-animation="pin"]')
 
   $pinContainers.forEach(($pinContainer) => {
-    const $pinItem = $pinContainer.querySelector('[data-child="pin"]'); //in foreach geen selectorAll
+    const $pinItem = $pinContainer.querySelector('[data-child="pin"]');
     gsap.to($pinItem, {
       y: window.innerHeight - $pinItem.scrollHeight,
       scrollTrigger: {

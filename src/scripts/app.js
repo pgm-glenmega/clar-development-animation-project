@@ -1,8 +1,4 @@
-import initLoad from "./animations/loading-animation";
-
-import {
-  loadingAnimation
-} from "./animations/loading-animation";
+import startLoad from "./animations/loading-animation";
 
 import {
   listAnimation
@@ -46,4 +42,4 @@ const afterLoader = () => {
 
 };
 
-initLoad(afterLoader);
+startLoad(afterLoader);

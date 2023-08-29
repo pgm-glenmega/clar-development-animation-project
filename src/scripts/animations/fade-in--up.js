@@ -1,9 +1,9 @@
 import gsap from 'gsap';
 
 export const fadeAnimation = () => {
-    const fadeElements = document.querySelectorAll('[data-animation="fade--in"]');
+    const $fadeElements = document.querySelectorAll('[data-animation="fade--in"]');
 
-    fadeElements.forEach(element => {
+    $fadeElements.forEach(element => {
         gsap.from(
             element, {
                 opacity: 0,

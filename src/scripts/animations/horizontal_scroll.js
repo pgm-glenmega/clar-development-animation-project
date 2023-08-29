@@ -40,7 +40,7 @@ export const sliderAnimation = () => {
 
       ScrollTrigger.create({
         trigger: $sliderChild,
-        containerAnimation: sliderContainer, //opzoeken!!
+        containerAnimation: sliderContainer,
         start: 'start 40%',
         end: 'end 30%',
         onEnter: () => elementAttributes($sliderChildren, color, backgroundColor, $sliders),
